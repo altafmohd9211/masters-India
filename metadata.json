@@ -1,0 +1,6 @@
+{
+  "name": "ReconAI",
+  "description": "AI-Powered GSTR-2B vs. Purchase Register Reconciliation Assistant for Indian Tax Managers and Chartered Accountants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
